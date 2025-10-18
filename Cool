@@ -1,0 +1,15 @@
+local function setFlag(name, value)
+    local flag = api:get_ui_object(name)
+    if flag then
+        flag:SetValue(value)
+    else
+        api:notify("Flag not found: " .. name, 3)
+    end
+end
+
+setFlag("strafes_enable", false)
+setFlag("anti_rpg", true)
+setFlag("anti_grenade", true)
+setFlag("anti_fling", true)
+setFlag("god_block", true)
+setFlag("better_void_range", 2100000000) -- 2.1 Billion 
